@@ -13,7 +13,7 @@ An exploratory structure-based workflow on human CDK16 (PDB 5G6V, chain A, resid
 | Stage | Tool | Compounds |
 |---|---|---|
 | ZINC15 natural-product library | ZINC15 | ~90,000 |
-| Physicochemical filters (Lipinski, Ghose, PAINS) | - | ~32,000 |
+| Physicochemical filters (Lipinski, Ghose, PAINS) | ADMETlab3.0 | ~32,000 |
 | Blind docking | InstaDock v1.0 (grid 66 x 67 x 82 A, centre 26.142, 48.697, 45.302) | top 100 |
 | ADMET / PAINS / solubility | SwissADME, ADMETlab 3.0 | 14 |
 | Activity spectra (context only) | PASS Online | 14 |
